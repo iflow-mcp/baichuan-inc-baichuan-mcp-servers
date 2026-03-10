@@ -1,5 +1,5 @@
 {
-  "name": "@baichuan-ai/baixiaoying-mcp-server",
+  "name": "@iflow-mcp/baichuan-inc-baixiaoying-mcp-server",
   "version": "0.2.4",
   "description": "Baixiaoying MCP Server - 百川医学大模型 MCP 服务，支持 MCP Apps，复刻百小应的视觉样式",
   "type": "module",
@@ -20,7 +20,7 @@
     }
   },
   "bin": {
-    "baixiaoying-mcp-server": "./dist/index.js"
+    "iflow-mcp_baichuan-inc-baixiaoying-mcp-server": "./dist/index.js"
   },
   "files": [
     "dist",
@@ -88,6 +88,7 @@
     "concurrently": "^8.2.2",
     "cross-env": "^7.0.3",
     "rimraf": "^6.0.1",
+    "typescript": "^5.9.3",
     "vite": "^5.4.11",
     "vite-plugin-singlefile": "^2.0.3"
   },
